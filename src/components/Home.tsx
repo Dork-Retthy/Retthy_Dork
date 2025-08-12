@@ -112,7 +112,7 @@ const Home = () => {
                   className="inline-flex items-center justify-center bg-gradient-to-r rounded-full mt-60"
                 >
                   <img
-                    src="src/images/photo_2024-06-10_15-14-52.jpg"
+                    src="/images/photo_2024-06-10_15-14-52.jpg"
                     alt=""
                     className='rounded-full w-10 h-10 animate-bounce-slow ml-10'
                   />
